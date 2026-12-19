@@ -25,7 +25,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 
 PDF_PATH  = "/home/user/Test-Game/Mage and Illusionist spells.pdf"
 OUT_PATH  = "/home/user/Test-Game/mage_illusionist_spells.xlsx"
-MODEL     = "claude-sonnet-4-6"
+MODEL     = "claude-opus-5-5"
 PAGES_PER_CHUNK = 5
 
 COLUMNS = [

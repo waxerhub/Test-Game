@@ -9,7 +9,7 @@ from __future__ import annotations
 import time
 import anthropic
 
-MODEL      = "claude-sonnet-4-6"
+MODEL      = "claude-opus-5-5"
 MAX_TOKENS = 4096
 
 SYSTEM_PROMPT = """\

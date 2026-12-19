@@ -26,7 +26,7 @@ from openpyxl.utils import get_column_letter
 
 XLSX_PATH = "/home/user/Test-Game/encyclopedia_magica_vol1.xlsx"
 OUT_PATH  = "/home/user/Test-Game/encyclopedia_magica_vol1.xlsx"
-MODEL     = "claude-sonnet-4-6"
+MODEL     = "claude-opus-5-5"
 WORKERS   = 3
 
 SYSTEM_PROMPT = """\
